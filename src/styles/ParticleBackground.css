@@ -1,0 +1,64 @@
+.aurora-container{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.aurora{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(90px);
+    opacity:.35;
+    animation:float 18s ease-in-out infinite;
+}
+
+.aurora1{
+    width:350px;
+    height:350px;
+    background:#8B5CF6;
+    top:-80px;
+    left:-80px;
+}
+
+.aurora2{
+    width:300px;
+    height:300px;
+    background:#06B6D4;
+    bottom:-60px;
+    right:-60px;
+    animation-delay:5s;
+}
+
+.aurora3{
+    width:250px;
+    height:250px;
+    background:#EC4899;
+    top:45%;
+    left:45%;
+    animation-delay:9s;
+}
+
+@keyframes float{
+
+0%{
+transform:translate(0,0) scale(1);
+}
+
+25%{
+transform:translate(120px,-80px) scale(1.15);
+}
+
+50%{
+transform:translate(-80px,120px) scale(.9);
+}
+
+75%{
+transform:translate(80px,40px) scale(1.1);
+}
+
+100%{
+transform:translate(0,0) scale(1);
+}
+
+}

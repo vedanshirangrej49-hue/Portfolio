@@ -1,0 +1,151 @@
+.contact{
+    padding:100px 10%;
+}
+
+.contact h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.contact-info{
+    background:var(--card);
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+}
+
+.contact-info h3{
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    color:#d6d6d6;
+    line-height:1.8;
+}
+
+.info-item{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+    align-items:center;
+}
+
+.info-item svg{
+    color:#8B5CF6;
+}
+
+.social-links{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+}
+
+.social-links a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:var(--bg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    background:var(--bg);
+    transform:translateY(-5px);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input,
+textarea{
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    background:var(--card);
+    color:var(--text);
+    outline:none;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#c9c9c9;
+}
+
+form button{
+    background:var(--bg);
+    color:var(--text);
+    padding:16px;
+    border-radius:50px;
+    transition:.3s;
+    font-size:16px;
+}
+
+form button:hover{
+    background:var(--bg);
+}
+
+.success{
+    margin-top:15px;
+    color:#06B6D4;
+    font-weight:600;
+}
+
+@media(max-width:768px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+.contact{
+
+padding:80px 20px;
+
+}
+
+}
+
+/* ---------- Light Theme Fix ---------- */
+
+.light .contact,
+.light .contact h2,
+.light .contact h3{
+    color:#111827 !important;
+}
+
+.light .contact p,
+.light .contact label{
+    color:#475569 !important;
+}
+
+.light input,
+.light textarea{
+
+    background:white !important;
+
+    color:#111827 !important;
+
+    border:1px solid #d1d5db;
+
+}
+
+.light input::placeholder,
+.light textarea::placeholder{
+
+    color:#6b7280;
+
+}

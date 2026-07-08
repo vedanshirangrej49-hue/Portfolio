@@ -1,0 +1,30 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    transition:0.3s;
+}
+
+:root{
+    --bg:#07111f;
+    --text:#ffffff;
+    --card:#111827;
+    --secondary-text:#cbd5e1;
+}
+
+.light{
+    --bg:#f8fafc;
+    --text:#111827;
+    --card:#ffffff;
+    --secondary-text:#475569;
+}
